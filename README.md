@@ -40,7 +40,6 @@ Aplikasi desktop sederhana untuk mengenkripsi dan mendekripsi file atau folder d
 - **Progress bar, log, dan tombol Stop.** Proses yang dihentikan tidak meninggalkan file setengah jadi.
 - **Pengecekan integritas:** file yang rusak atau password yang salah ditolak, dan tidak menghasilkan file keluaran.
 
-Yang dilewati otomatis: file `.enc` saat enkripsi, file selain `.enc` saat dekripsi, tautan simbolik, dan file skrip `encrypt-recursive.js`, `decrypt-recursive.js`, `EncryptAll.bat`, `DecryptAll.bat`, serta `encrypt_gui.py` itu sendiri.
 
 ## Persyaratan
 
@@ -53,7 +52,7 @@ Berjalan offline setelah terpasang.
 
 ## Instalasi
 
-Unduh kode program (ganti `USERNAME` dengan akun GitHub pemilik repositori):
+Unduh kode program :
 
 ```bash
 git clone https://github.com/denta-ah/encryptor.git
@@ -72,7 +71,7 @@ Jika muncul nomor versi, sudah terpasang. Jika muncul `ModuleNotFoundError`, pas
 
 ### Windows
 
-**Cara termudah: klik dua kali `JalankanEncryptGUI.bat`.** Tanpa mengetik di terminal.
+**Cara termudah: klik dua kali `run_EncryptGUI.bat`.** Tanpa mengetik di terminal.
 
 1. Pasang Python dari [python.org](https://www.python.org/downloads/) (centang **Add python.exe to PATH**), atau jalankan `winget install Python.Python.3.13` di PowerShell.
 2. Klik dua kali `run_EncryptGUI.bat`.
@@ -161,7 +160,7 @@ Catatan:
 | `Password salah atau file rusak` | Periksa password (huruf besar/kecil dan spasi). Jika benar, file kemungkinan rusak atau terpotong |
 | `Bukan file terenkripsi yang valid` | File bukan hasil program ini atau skrip Node `ENC1` yang kompatibel |
 | `py` tidak dikenali | Coba `python` atau `python3` |
-| `JalankanEncryptGUI.bat` bilang Python belum ditemukan | Pasang Python dan centang **Add python.exe to PATH**, lalu klik dua kali lagi. Pastikan komponen **tcl/tk** ikut terpasang |
+| `run_EncryptGUI.bat` bilang Python belum ditemukan | Pasang Python dan centang **Add python.exe to PATH**, lalu klik dua kali lagi. Pastikan komponen **tcl/tk** ikut terpasang |
 | Windows menampilkan peringatan SmartScreen saat membuka `.bat` | Wajar untuk file hasil unduhan. Buka isinya dengan Notepad untuk memeriksa, lalu pilih **More info > Run anyway** jika Anda percaya |
 | `externally-managed-environment` (Linux/macOS) | Pakai virtual environment seperti pada langkah instalasi |
 
