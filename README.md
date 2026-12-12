@@ -24,7 +24,7 @@ Aplikasi desktop sederhana untuk mengenkripsi dan mendekripsi file atau folder d
 
 ## Tampilan
 
-![Tampilan Encrypt / Decrypt GUI](docs/screenshot.png)
+![Tampilan Encrypt / Decrypt GUI](docs/screenshot2.png)
 
 *Tangkapan layar di Linux dengan data contoh. Gaya jendela mengikuti sistem operasi.*
 
